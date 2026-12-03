@@ -1,0 +1,35 @@
+{
+  "mode": "auto",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "captions": true,
+  "keep_clip_audio": false,
+  "clip_audio_volume": 0.3,
+  "music_volume": 0.15,
+  "voice_volume": 1.0,
+  "lead_in_sec": 0.25,
+  "max_speedup": 1.3,
+  "voices": {
+    "narrator": {
+      "pitch": -2,
+      "speed": 1.0
+    },
+    "मीना": {
+      "pitch": 1,
+      "speed": 1.0
+    },
+    "किशन": {
+      "pitch": -1,
+      "speed": 1.08
+    },
+    "हरिया": {
+      "pitch": -4,
+      "speed": 0.95
+    },
+    "चौकीदार": {
+      "pitch": -5,
+      "speed": 0.9
+    }
+  }
+}
